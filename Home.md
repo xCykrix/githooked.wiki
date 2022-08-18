@@ -53,7 +53,7 @@ deno run test
 
 exit 0
 ```
-4. Add files and run a commit. You should now see the code defined above has been executed.
+4. Add files and run a commit. You should now see the comamnds defined above have been executed.
 
 
 
