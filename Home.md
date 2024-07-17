@@ -1,4 +1,4 @@
-# Amethyst Githooked - githooked - xCykrix
+# githooked - xCykrix
 
 ## Table of Contents
 
