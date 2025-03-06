@@ -7,18 +7,41 @@
 
 ## Installation
 
-Module Path: `https://raw.githubusercontent.com/xCykrix/githooked/main/mod.ts`
-
-Versioned Path: `https://raw.githubusercontent.com/xCykrix/githooked/COMMIT_HASH/main/mod.ts`
+```bash
+wget -O githooked https://github.com/xCykrix/githooked/releases/download/v2.1.0/githooked
+```
 
 ##### Command Line Usage
 
-Please use one of the following to install githooked. These provide you with different options for controlling the version utilized. You need to call this once when the repository is cloned.
+```
+githooked - Manage git hooks across your project with cross-platform support and mobility. Comfortably integrates with git to allow custom scripting. Designed for Bash 4.0 or compatible. Compatible with Git SCM (Git for Windows).
 
-```sh
-deno run --no-check=remote --allow-run=deno,git,chmod --allow-read --allow-write=.git-hooks https://deno.land/x/githooked/mod.ts install
-deno run --no-check=remote --allow-run=deno,git,chmod --allow-read --allow-write=.git-hooks https://raw.githubusercontent.com/xCykrix/githooked/main/mod.ts install
-deno run --no-check=remote --allow-run=deno,git,chmod --allow-read --allow-write=.git-hooks https://raw.githubusercontent.com/xCykrix/githooked/COMMIT_HASH/mod.ts install
+Usage:
+  githooked [OPTIONS] COMMAND
+  githooked [COMMAND] --help | -h
+  githooked --version | -v
+
+Commands:
+  install    Install githooked runtime on the current path. Requires './.git/' to be present.
+  generate   Generate default githooked 'no-op' placeholder hooks.
+
+Global Options:
+  --trace, -t
+    Print additional information and details.
+
+  --quiet, -q (repeatable)
+    Suppress informational messages and details.
+
+  --help, -h
+    Show this help
+
+  --version, -v
+    Show version number
+
+Examples:
+  ./githooked --help
+  ./githooked install
+  ./githooked generate prepare-commit-msg pre-commit pre-push
 ```
 
 ## Create a Script
@@ -49,7 +72,7 @@ exit 0
 # Your script begins here.
 # The last command to run, or explicit "exit" commands, will determine the status code to Git.
 
-deno run test
+# do something
 
 exit 0
 ```
